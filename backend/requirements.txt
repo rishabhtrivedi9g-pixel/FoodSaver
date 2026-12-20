@@ -1,7 +1,8 @@
 fastapi
-uvicorn[standard]
-pytest
-httpx
+uvicorn
 sqlalchemy
 pymysql
-pydotenv
+python-dotenv
+pandas
+numpy
+scikit-learn
